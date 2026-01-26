@@ -4,51 +4,89 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="90aa1b00-aa8a-4b6c-b90f-20223cdb2263" name="Changes" comment="" />
+    <list default="true" id="51a2d49b-2d11-4e25-9fb9-51b5abecd493" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/JavaEightFeatures" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/UserLogin-Servlet/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/UserLogin-Servlet/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/UserLogin-Servlet/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/UserLogin-Servlet/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/UserLogin-Servlet/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/UserLogin-Servlet/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/UserLogin-Servlet/src/main/java/org/example/LoginServlet.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/VirtualClassroom-CollectionFramework/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/VirtualClassroom-CollectionFramework/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/VirtualClassroom-CollectionFramework/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/VirtualClassroom-CollectionFramework/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/VirtualClassroom-CollectionFramework/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/VirtualClassroom-CollectionFramework/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/VirtualClassroom-CollectionFramework/src/main/java/org/example/Course.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/VirtualClassroom-CollectionFramework/src/main/java/org/example/Instructor.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/VirtualClassroom-CollectionFramework/src/main/java/org/example/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/VirtualClassroom-CollectionFramework/src/main/java/org/example/Student.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/new/VirtualClassroom-CollectionFramework/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/new/VirtualClassroom-CollectionFramework/.idea/workspace.xml" beforeDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "customColor": "",
-  "associatedIndex": 6
-}]]></component>
-  <component name="ProjectId" id="38BcrKvexuulXxPrxfiV4GRmkde" />
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="38nGFvnu6OHqsx7c1VISjQwc4vP" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Application.Main.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "dart.analysis.tool.window.visible": "false",
+    "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
-    "nodejs_package_manager_path": "npm",
-    "vue.rearranger.settings.migration": "true"
+    "last_opened_file_path": "D:/GE Vernova/STEP/VirtualClassroom-CollectionFramework",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0"
   }
 }]]></component>
-  <component name="SharedIndexes">
-    <attachedChunks>
-      <set>
-        <option value="bundled-jdk-30f59d01ecdd-26cb7f24e5b0-intellij.indexing.shared.core-IU-253.29346.240" />
-        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-IU-253.29346.240" />
-      </set>
-    </attachedChunks>
+  <component name="RunManager">
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.example.Main" />
+      <module name="VirtualClassroom" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Main" />
+      </list>
+    </recent_temporary>
   </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="90aa1b00-aa8a-4b6c-b90f-20223cdb2263" name="Changes" comment="" />
-      <created>1768276603037</created>
+      <changelist id="51a2d49b-2d11-4e25-9fb9-51b5abecd493" name="Changes" comment="" />
+      <created>1769427837589</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
-      <updated>1768276603037</updated>
-      <workItem from="1768276605957" duration="56000" />
+      <updated>1769427837589</updated>
     </task>
     <servers />
-  </component>
-  <component name="TypeScriptGeneratedFilesManager">
-    <option name="version" value="3" />
   </component>
 </project>
